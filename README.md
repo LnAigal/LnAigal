@@ -75,16 +75,16 @@ motto      : "Always Learning. Always Building."
 |---|---|
 | 🔗 **Laksh Builds** | Central hub for all my projects |
 | 📘 **NMAMIT Notes Hub** | 1st Year Notes Platform for students |
-| 📗 **Laksh Notes 2.0** | 2nd Year AIML Notes & Resources |
-| 🧪 **Laksh LabCode** | Lab Programs + Downloadable PDFs |
+| 🎓 **Laksh Learns** | Curated Online Learning Resources |
 
 ### 🛠️ Tools & Apps
 | Project | Description |
 |---|---|
 | 📖 **Laksh Guides** | Coding & Tech References |
-| ✅ **Task Master** | Full-featured Task Management App |
-| 📂 **Laksh Drops** | Drag & Drop File Sharing |
-| 🎵 **Laksh Music** | Web-based Music Player |
+| 🌌 **Fireverse OS** | Web-based Desktop OS & Firefox Extension |
+| 📤 **SendHere** | Secure File Sharing via Access Keys |
+| ⌨️ **VirBoard** | Phone as a Wireless Keyboard |
+| 🎮 **VirCtrl** | Phone as a Virtual Gamepad for Linux |
 | 🌐 **Laksh Portfolio** | Personal Portfolio Website |
 
 </div>
